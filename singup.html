@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+    <div>
+        <ul class="nav justify-content-end">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Email</a></li>
+            <li class="nav-item"> <a class="nav-link" href="#">Phone Namber</a> </li>
+            <li class="nav-item"><a class="nav-link" href="#">Wishlist</a></li>
+            <li class="nav-item"> <a class="nav-link" href="Loing.html">LogIn</a></li>
+            <li class="nav-item"> <a class="nav-link" href="singup.html">Register</a></li>
+        </ul>
+    </div>
+    <div>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="Index.html"><img src="Pic/client-6.png" alt="Shop Logo"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="Index.html">Home</a>
+                        </li>
+                        <li class="nav-item"> <a class="nav-link" href="Product.html">Product</a></li>
+                        <li class="nav-item"> <a class="nav-link" href="Product-Detail.html">Product Detail</a></li>
+                        <li class="nav-item"> <a class="nav-link" href="Shoping.html">Shoping</a></li>
+                        <li class="nav-item"><a class="nav-link" href="singup.html">Singup</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Loing.html">Login</a></li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <button type="button" class="btn btn-outlin-danger position-relative">
+                            <P><i class="bi bi-cart h2"></i></P>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                3
+                                <span class="visually-hidden">unread messages</span>
+                            </span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <div>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="Index.html">Home</a></li>
+                <li class="breadcrumb-item " aria-current="page"> <a href="Loing.html"></a>Login</li>
+                <li class="breadcrumb-item active" aria-current="page"> <a href="singup.html"></a>Register</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="text-center w-50 mx-auto">
+        <form class="card" style="text-align: center;" onsubmit="return confirmlogin();">
+            <table>Register</table> <br>
+            <input type="text" class="form-control" placeholder="Fast Name" required> <input class="form-control"
+                type="text" placeholder="Last Name" required> <br>
+            <input type="number" class="form-control" placeholder="Phone Number" required> <input class="form-control"
+                type="email" placeholder="Email" required> <br>
+            <input type="text" class="form-control" placeholder="User Name" required>
+            <inpu class="form-control" t type="password" placeholder="password" required>
+                <br>
+
+
+                <button class="btn btn-secondary">Register</button>
+        </form>
+    </div>
+
+    <footer class="bg-dark text-light pt-5 ">
+        <div class="container">
+            <hr class="border-secondary">
+            <div class="row align-items-center pb-3">
+                <div class="col-md-6 text-center text-md-start small text-secondary">
+                    &copy; 2026 Your Company Name. All Rights Reserved.
+                    <p id="datetime"> </p>
+                </div>
+
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#" class="text-secondary me-3 text-decoration-none">Privacy Policy</a>
+                    <a href="#" class="text-secondary text-decoration-none">Terms & Conditions</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <script src="bootstrap/js/bootstrap.min.js"></script>
+    <script src="Script.js"></script>
+</body>
+
+</html>
